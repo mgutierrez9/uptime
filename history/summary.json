@@ -11,7 +11,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.73%",
     "time": 110,
-    "timeDay": 83,
+    "timeDay": 84,
     "timeWeek": 103,
     "timeMonth": 93,
     "timeYear": 110,
@@ -32,7 +32,7 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 183,
-    "timeDay": 162,
+    "timeDay": 227,
     "timeWeek": 190,
     "timeMonth": 186,
     "timeYear": 180,
@@ -44,13 +44,13 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.procomitsolutions.com.ico",
     "slug": "procom",
     "status": "down",
-    "uptime": "85.49%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "89.84%",
+    "uptime": "85.48%",
+    "uptimeDay": "90.11%",
+    "uptimeWeek": "98.59%",
+    "uptimeMonth": "99.67%",
+    "uptimeYear": "89.82%",
     "time": 1325,
-    "timeDay": 1294,
+    "timeDay": 112,
     "timeWeek": 2018,
     "timeMonth": 2365,
     "timeYear": 1368,
@@ -95,7 +95,7 @@
       "2026-08-01": 1435,
       "2026-11-03": 230,
       "2026-11-02": 1314,
-      "2026-12-27": 0
+      "2026-12-27": 142
     }
   }
 ]
